@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PayProof – Support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Public+Sans:wght@300..700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f7f5ef; --surface: #ffffff; --divider: #e5e1d6;
+      --text: #1c2b23; --muted: #6b7168; --ink: #0f3c2e; --primary: #1a7359;
+      --display: 'Fraunces', Georgia, serif; --body: 'Public Sans', system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #101613; --surface: #182019; --divider: #263129;
+              --text: #e8ebe5; --muted: #96a099; --ink: #cfe0d5; --primary: #4fa886; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--body); background: var(--bg); color: var(--text);
+           line-height: 1.7; font-size: 1.0625rem; -webkit-font-smoothing: antialiased; }
+    header { display: flex; align-items: center; justify-content: space-between;
+             padding: 1rem 1.5rem; border-bottom: 1px solid var(--divider); }
+    .logo { display: flex; align-items: center; gap: 0.65rem; text-decoration: none; color: var(--text); }
+    .mark { width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(160deg, #0f3c2e, #1a7359);
+            display: flex; align-items: center; justify-content: center; }
+    .mark span { width: 16px; height: 20px; background: #f7f5ef; border-radius: 2px; display: block;
+                 background-image: linear-gradient(#1a7359 0 3px, transparent 3px); }
+    .logo b { font-family: var(--display); font-weight: 600; font-size: 1.15rem; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 1.1rem; font-size: 0.9rem; }
+    nav a:hover, nav a[aria-current] { color: var(--primary); }
+    main { max-width: 720px; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+    h1 { font-family: var(--display); color: var(--ink); font-size: clamp(2rem, 5vw, 2.75rem);
+         font-weight: 600; margin-bottom: 0.5rem; }
+    .lede { color: var(--muted); margin-bottom: 2.5rem; }
+    details { background: var(--surface); border: 1px solid var(--divider); border-radius: 12px;
+              padding: 1rem 1.3rem; margin-bottom: 0.75rem; }
+    summary { font-weight: 600; color: var(--ink); cursor: pointer; }
+    details p { margin-top: 0.7rem; color: var(--text); }
+    a { color: var(--primary); }
+    .contact { background: linear-gradient(160deg, #0f3c2e, #1a7359); color: #f2f1ea;
+               border-radius: 14px; padding: 1.6rem; margin-top: 2.5rem; text-align: center; }
+    .contact a { color: #fff; font-weight: 600; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 2rem;
+             border-top: 1px solid var(--divider); }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="privacy-policy.html"><span class="mark"><span></span></span><b>PayProof</b></a>
+    <nav>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html" aria-current="page">Support</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Support</h1>
+    <p class="lede">Answers to the most common questions about PayProof.</p>
+
+    <details>
+      <summary>How do I create my first pay stub?</summary>
+      <p>Tap <strong>Create Pay Stub</strong>, then fill in three things: who pays (the business), who gets paid (the worker — that can be you), and the pay itself. PayProof does the math and shows a live summary as you type. Tap <strong>Generate</strong> when you're done.</p>
+    </details>
+    <details>
+      <summary>Where do the tax percentages come from?</summary>
+      <p>Social Security (6.2%) and Medicare (1.45%) are fixed federal rates. Federal and state withholding are pre-filled with reasonable estimates — every percentage is editable. If you have an old pay stub, copying its percentages gives the most accurate result.</p>
+    </details>
+    <details>
+      <summary>Why does my PDF say PREVIEW on it?</summary>
+      <p>Previewing is free. Exporting a clean, watermark-free PDF requires PayProof Pro — weekly (with a 3-day free trial), yearly, or a one-time lifetime purchase.</p>
+    </details>
+    <details>
+      <summary>How do I generate several pay periods at once?</summary>
+      <p>In the form, increase <strong>Pay stubs to generate</strong>. PayProof creates consecutive periods ending on the date you chose, and the year-to-date totals accumulate automatically across them.</p>
+    </details>
+    <details>
+      <summary>How do I cancel my subscription?</summary>
+      <p>Subscriptions are managed by Apple: open <strong>Settings &gt; your name &gt; Subscriptions</strong> on your iPhone, select PayProof Pro and tap Cancel. You keep access until the end of the paid period.</p>
+    </details>
+    <details>
+      <summary>I paid but exports are still watermarked</summary>
+      <p>Open the paywall and tap <strong>Restore Purchases</strong>. If that doesn't fix it, make sure you're signed into the same Apple Account that made the purchase, then contact us.</p>
+    </details>
+    <details>
+      <summary>Is my data private?</summary>
+      <p>Completely. Everything stays on your device — no account, no server, no analytics. See the <a href="privacy-policy.html">Privacy Policy</a>.</p>
+    </details>
+
+    <div class="contact">
+      <p>Still stuck? We reply fast.</p>
+      <a href="mailto:fxromualdnui@gmail.com">fxromualdnui@gmail.com</a>
+    </div>
+  </main>
+  <footer>© 2026 PayProof · Pay stubs, made simple.</footer>
+</body>
+</html>
